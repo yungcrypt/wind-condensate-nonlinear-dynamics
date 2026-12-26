@@ -1,0 +1,603 @@
+{
+  "run_id": "44_2d_sp_merger_20261226T143443Z",
+  "headon_b0": [
+    {
+      "xi_kpc": 30.0,
+      "impact_b_kpc": 0.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.76,
+      "nyquist_2d": 0.12610169653267284,
+      "ground_state_main": {
+        "sigma_peak": 513219340940.4727,
+        "r_core_hm_kpc": 22.09708691207961,
+        "r_rms_kpc": 28.274690675348364
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 14917511707.331285,
+        "r_core_hm_kpc": 34.938562148434215,
+        "r_rms_kpc": 53.369014625172106
+      },
+      "bullet_centroid_end_kpc": [
+        493.25,
+        -0.0
+      ],
+      "main_centroid_end_kpc": [
+        -216.96,
+        -0.0
+      ],
+      "cluster_sep_end_kpc": 710.21,
+      "offset_xy_kpc": [
+        -200.91,
+        -0.0
+      ],
+      "dr_peak_2d_kpc": 200.91,
+      "core_retention": 0.0016,
+      "wake_asymmetry": 0.9639,
+      "wake_trailing_mass_frac": 0.0088,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 1,
+        "n_antivortex": 1,
+        "n_total": 2,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 6.310160427807486e-14,
+      "energy_init": -2.5995753690641536e+16,
+      "energy_end": -2.6005885539858984e+16
+    },
+    {
+      "xi_kpc": 40.0,
+      "impact_b_kpc": 0.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.3,
+      "nyquist_2d": 1.185423335569488e-06,
+      "ground_state_main": {
+        "sigma_peak": 375129062223.1184,
+        "r_core_hm_kpc": 22.09708691207961,
+        "r_rms_kpc": 33.12585047951677
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 10455867642.247345,
+        "r_core_hm_kpc": 49.41058844013093,
+        "r_rms_kpc": 64.16656561967802
+      },
+      "bullet_centroid_end_kpc": [
+        493.26,
+        -0.0
+      ],
+      "main_centroid_end_kpc": [
+        -62.71,
+        -0.0
+      ],
+      "cluster_sep_end_kpc": 555.97,
+      "offset_xy_kpc": [
+        4.441,
+        0.0
+      ],
+      "dr_peak_2d_kpc": 4.441,
+      "core_retention": 0.5268,
+      "wake_asymmetry": 0.1076,
+      "wake_trailing_mass_frac": 0.2053,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 1,
+        "n_antivortex": 1,
+        "n_total": 2,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 6.488413547237072e-14,
+      "energy_init": -2.549030512486505e+16,
+      "energy_end": -2.5363020336872364e+16
+    },
+    {
+      "xi_kpc": 60.0,
+      "impact_b_kpc": 0.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.48,
+      "nyquist_2d": 4.607629614629577e-15,
+      "ground_state_main": {
+        "sigma_peak": 237790316991.62573,
+        "r_core_hm_kpc": 31.25,
+        "r_rms_kpc": 41.733805756991
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 6272532372.299761,
+        "r_core_hm_kpc": 64.42352540027595,
+        "r_rms_kpc": 83.60682606952783
+      },
+      "bullet_centroid_end_kpc": [
+        488.72,
+        -0.0
+      ],
+      "main_centroid_end_kpc": [
+        -47.44,
+        -0.0
+      ],
+      "cluster_sep_end_kpc": 536.16,
+      "offset_xy_kpc": [
+        24.63,
+        -0.0
+      ],
+      "dr_peak_2d_kpc": 24.63,
+      "core_retention": 0.4148,
+      "wake_asymmetry": -0.1024,
+      "wake_trailing_mass_frac": 0.2443,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 1,
+        "n_antivortex": 1,
+        "n_total": 2,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 6.898395721925132e-14,
+      "energy_init": -2.4523729675504828e+16,
+      "energy_end": -2.439723079863423e+16
+    },
+    {
+      "xi_kpc": 80.0,
+      "impact_b_kpc": 0.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.36,
+      "nyquist_2d": 2.1086871222496085e-21,
+      "ground_state_main": {
+        "sigma_peak": 169771314901.65738,
+        "r_core_hm_kpc": 34.938562148434215,
+        "r_rms_kpc": 49.5322525943704
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 4370177144.060037,
+        "r_core_hm_kpc": 69.87712429686843,
+        "r_rms_kpc": 100.59173874501387
+      },
+      "bullet_centroid_end_kpc": [
+        482.46,
+        -0.0
+      ],
+      "main_centroid_end_kpc": [
+        -45.85,
+        -0.0
+      ],
+      "cluster_sep_end_kpc": 528.31,
+      "offset_xy_kpc": [
+        50.2,
+        -0.0
+      ],
+      "dr_peak_2d_kpc": 50.2,
+      "core_retention": 0.3436,
+      "wake_asymmetry": -0.142,
+      "wake_trailing_mass_frac": 0.2561,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 2,
+        "n_antivortex": 2,
+        "n_total": 4,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 6.274509803921566e-14,
+      "energy_init": -2.3610938228587748e+16,
+      "energy_end": -2.3483988063198452e+16
+    }
+  ],
+  "offaxis_b150": [
+    {
+      "xi_kpc": 30.0,
+      "impact_b_kpc": 150.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 5.86,
+      "nyquist_2d": 0.01865805128333845,
+      "ground_state_main": {
+        "sigma_peak": 513219340940.4727,
+        "r_core_hm_kpc": 22.09708691207961,
+        "r_rms_kpc": 28.274690675348364
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 14917511707.331285,
+        "r_core_hm_kpc": 34.938562148434215,
+        "r_rms_kpc": 53.369014625172106
+      },
+      "bullet_centroid_end_kpc": [
+        447.95,
+        -231.63
+      ],
+      "main_centroid_end_kpc": [
+        -201.5,
+        12.49
+      ],
+      "cluster_sep_end_kpc": 693.81,
+      "offset_xy_kpc": [
+        -201.497,
+        -68.676
+      ],
+      "dr_peak_2d_kpc": 212.879,
+      "core_retention": 0.0038,
+      "wake_asymmetry": 0.9876,
+      "wake_trailing_mass_frac": 0.0484,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 9,
+        "n_antivortex": 9,
+        "n_total": 18,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 5.846702317290553e-14,
+      "energy_init": -2.59507221038842e+16,
+      "energy_end": -2.595036610411195e+16
+    },
+    {
+      "xi_kpc": 40.0,
+      "impact_b_kpc": 150.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.08,
+      "nyquist_2d": 2.74770248767201e-07,
+      "ground_state_main": {
+        "sigma_peak": 375129062223.1184,
+        "r_core_hm_kpc": 22.09708691207961,
+        "r_rms_kpc": 33.12585047951677
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 10455867642.247345,
+        "r_core_hm_kpc": 49.41058844013093,
+        "r_rms_kpc": 64.16656561967802
+      },
+      "bullet_centroid_end_kpc": [
+        459.0,
+        -205.3
+      ],
+      "main_centroid_end_kpc": [
+        -52.14,
+        25.84
+      ],
+      "cluster_sep_end_kpc": 560.98,
+      "offset_xy_kpc": [
+        3.74,
+        -4.81
+      ],
+      "dr_peak_2d_kpc": 6.093,
+      "core_retention": 0.5669,
+      "wake_asymmetry": 0.0543,
+      "wake_trailing_mass_frac": 0.1954,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 4,
+        "n_antivortex": 0,
+        "n_total": 4,
+        "net_charge": 4
+      },
+      "mass_rel_drift": 5.775401069518713e-14,
+      "energy_init": -2.5445236775212264e+16,
+      "energy_end": -2.5321199021465016e+16
+    },
+    {
+      "xi_kpc": 60.0,
+      "impact_b_kpc": 150.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.36,
+      "nyquist_2d": 2.3783450277089923e-15,
+      "ground_state_main": {
+        "sigma_peak": 237790316991.62573,
+        "r_core_hm_kpc": 31.25,
+        "r_rms_kpc": 41.733805756991
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 6272532372.299761,
+        "r_core_hm_kpc": 64.42352540027595,
+        "r_rms_kpc": 83.60682606952783
+      },
+      "bullet_centroid_end_kpc": [
+        456.47,
+        -196.89
+      ],
+      "main_centroid_end_kpc": [
+        -43.43,
+        24.58
+      ],
+      "cluster_sep_end_kpc": 546.77,
+      "offset_xy_kpc": [
+        22.661,
+        -11.435
+      ],
+      "dr_peak_2d_kpc": 25.383,
+      "core_retention": 0.4408,
+      "wake_asymmetry": -0.0588,
+      "wake_trailing_mass_frac": 0.2482,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 1,
+        "n_antivortex": 1,
+        "n_total": 2,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 6.399286987522279e-14,
+      "energy_init": -2.447862633370232e+16,
+      "energy_end": -2.4354292071192564e+16
+    },
+    {
+      "xi_kpc": 80.0,
+      "impact_b_kpc": 150.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 5.83,
+      "nyquist_2d": 1.6682271003155893e-21,
+      "ground_state_main": {
+        "sigma_peak": 169771314901.65738,
+        "r_core_hm_kpc": 34.938562148434215,
+        "r_rms_kpc": 49.5322525943704
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 4370177144.060037,
+        "r_core_hm_kpc": 69.87712429686843,
+        "r_rms_kpc": 100.59173874501387
+      },
+      "bullet_centroid_end_kpc": [
+        452.31,
+        -192.01
+      ],
+      "main_centroid_end_kpc": [
+        -42.32,
+        23.28
+      ],
+      "cluster_sep_end_kpc": 539.45,
+      "offset_xy_kpc": [
+        62.832,
+        -30.312
+      ],
+      "dr_peak_2d_kpc": 69.761,
+      "core_retention": 0.3653,
+      "wake_asymmetry": -0.1039,
+      "wake_trailing_mass_frac": 0.2647,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 1,
+        "n_antivortex": 0,
+        "n_total": 1,
+        "net_charge": 1
+      },
+      "mass_rel_drift": 6.149732620320853e-14,
+      "energy_init": -2.3565884520886396e+16,
+      "energy_end": -2.3440991192519172e+16
+    }
+  ],
+  "coherent_control": {
+    "xi_kpc": 40.0,
+    "impact_b_kpc": 150.0,
+    "coherent": true,
+    "N": 256,
+    "L_kpc": 4000.0,
+    "dx_kpc": 15.625,
+    "n_steps": 334,
+    "dt_myr": 0.7485029940119761,
+    "wall_s": 5.98,
+    "nyquist_2d": 4.2360032823193324e-08,
+    "ground_state_main": {
+      "sigma_peak": 375129062223.1184,
+      "r_core_hm_kpc": 22.09708691207961,
+      "r_rms_kpc": 33.12585047951677
+    },
+    "ground_state_bullet": {
+      "sigma_peak": 10455867642.247345,
+      "r_core_hm_kpc": 49.41058844013093,
+      "r_rms_kpc": 64.16656561967802
+    },
+    "bullet_centroid_end_kpc": [
+      459.0,
+      -205.3
+    ],
+    "main_centroid_end_kpc": [
+      -52.14,
+      25.84
+    ],
+    "cluster_sep_end_kpc": 560.98,
+    "offset_xy_kpc": [
+      3.74,
+      -4.81
+    ],
+    "dr_peak_2d_kpc": 6.093,
+    "core_retention": 0.5669,
+    "wake_asymmetry": 0.0538,
+    "wake_trailing_mass_frac": 0.1952,
+    "vortices_main": {
+      "n_vortex": 0,
+      "n_antivortex": 0,
+      "n_total": 0,
+      "net_charge": 0
+    },
+    "vortices_bullet": {
+      "n_vortex": 0,
+      "n_antivortex": 0,
+      "n_total": 0,
+      "net_charge": 0
+    },
+    "mass_rel_drift": 5.704096893534641e-14,
+    "energy_init": -2.544526337280179e+16,
+    "energy_end": -2.5321225576051124e+16
+  },
+  "convergence_256_vs_512": {
+    "n256": {
+      "xi_kpc": 40.0,
+      "impact_b_kpc": 150.0,
+      "coherent": false,
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "n_steps": 334,
+      "dt_myr": 0.7485029940119761,
+      "wall_s": 6.08,
+      "nyquist_2d": 2.74770248767201e-07,
+      "ground_state_main": {
+        "sigma_peak": 375129062223.1184,
+        "r_core_hm_kpc": 22.09708691207961,
+        "r_rms_kpc": 33.12585047951677
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 10455867642.247345,
+        "r_core_hm_kpc": 49.41058844013093,
+        "r_rms_kpc": 64.16656561967802
+      },
+      "bullet_centroid_end_kpc": [
+        459.0,
+        -205.3
+      ],
+      "main_centroid_end_kpc": [
+        -52.14,
+        25.84
+      ],
+      "cluster_sep_end_kpc": 560.98,
+      "offset_xy_kpc": [
+        3.74,
+        -4.81
+      ],
+      "dr_peak_2d_kpc": 6.093,
+      "core_retention": 0.5669,
+      "wake_asymmetry": 0.0543,
+      "wake_trailing_mass_frac": 0.1954,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 4,
+        "n_antivortex": 0,
+        "n_total": 4,
+        "net_charge": 4
+      },
+      "mass_rel_drift": 5.775401069518713e-14,
+      "energy_init": -2.5445236775212264e+16,
+      "energy_end": -2.5321199021465016e+16
+    },
+    "n512": {
+      "xi_kpc": 40.0,
+      "impact_b_kpc": 150.0,
+      "coherent": false,
+      "N": 512,
+      "L_kpc": 4000.0,
+      "dx_kpc": 7.8125,
+      "n_steps": 659,
+      "dt_myr": 0.37936267071320184,
+      "wall_s": 74.43,
+      "nyquist_2d": 1.7976177692622753e-30,
+      "ground_state_main": {
+        "sigma_peak": 375129061585.7399,
+        "r_core_hm_kpc": 24.705294220065465,
+        "r_rms_kpc": 33.125850479520885
+      },
+      "ground_state_bullet": {
+        "sigma_peak": 10455867642.238575,
+        "r_core_hm_kpc": 50.02440810494413,
+        "r_rms_kpc": 64.16656561967801
+      },
+      "bullet_centroid_end_kpc": [
+        462.14,
+        -202.64
+      ],
+      "main_centroid_end_kpc": [
+        -44.92,
+        25.97
+      ],
+      "cluster_sep_end_kpc": 556.22,
+      "offset_xy_kpc": [
+        8.206,
+        -2.87
+      ],
+      "dr_peak_2d_kpc": 8.694,
+      "core_retention": 0.5834,
+      "wake_asymmetry": -0.0169,
+      "wake_trailing_mass_frac": 0.1962,
+      "vortices_main": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "vortices_bullet": {
+        "n_vortex": 0,
+        "n_antivortex": 0,
+        "n_total": 0,
+        "net_charge": 0
+      },
+      "mass_rel_drift": 2.1836007130124769e-13,
+      "energy_init": -2.5445236775212276e+16,
+      "energy_end": -2.532211594683432e+16
+    }
+  }
+}

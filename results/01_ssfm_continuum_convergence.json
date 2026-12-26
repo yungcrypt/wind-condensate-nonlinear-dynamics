@@ -1,0 +1,1192 @@
+{
+  "run_id": "43_ssfm_convergence_20261226T142356Z",
+  "stage1_spatial_ladder": [
+    {
+      "N": 128,
+      "L_kpc": 4000.0,
+      "dx_kpc": 31.25,
+      "xi_kpc": 80.0,
+      "stability": {
+        "nu_kin": 81.81697319999999,
+        "dx_nyq_limit_kpc": 17.9519580205131,
+        "max_abs_phi": 32.6141405875,
+        "dt_kin_limit_myr": 3.7993277686586207,
+        "dt_pot_limit_myr": 0.2508634957910187,
+        "dt_max_myr": 0.2508634957910187
+      },
+      "diagnostics": {
+        "dt_myr": 3.125,
+        "n_steps": 80,
+        "mass_rel_drift": 5.7731597280508124e-15,
+        "energy_start": -20.474603389294817,
+        "energy_end": -15.734859464501255,
+        "work_ext": 4.740670540316545,
+        "energy_balance_rel_drift": 4.5256824045145436e-05,
+        "nyquist_ratio": 5.24468010527782e-08,
+        "boundary_density_ratio": 4.5918503321156005e-12
+      },
+      "observables": {
+        "dr_peak_parab_kpc": 6.876939443898725,
+        "x_peak_parab_kpc": 6.876939443898725,
+        "sigma_peak_parab": 0.00401407763208301,
+        "dr_peak_exact_kpc": 1.2519394438987277,
+        "x_peak_exact_kpc": 1.2519394438987277,
+        "sigma_peak_exact": 0.0040045537760221754,
+        "rel_peak_amp": 0.7807675437615601,
+        "core_retention": 0.7867639310597565
+      }
+    },
+    {
+      "N": 256,
+      "L_kpc": 4000.0,
+      "dx_kpc": 15.625,
+      "xi_kpc": 80.0,
+      "stability": {
+        "nu_kin": 81.81697319999999,
+        "dx_nyq_limit_kpc": 17.9519580205131,
+        "max_abs_phi": 32.6141405875,
+        "dt_kin_limit_myr": 0.9498319421646552,
+        "dt_pot_limit_myr": 0.2508634957910187,
+        "dt_max_myr": 0.2508634957910187
+      },
+      "diagnostics": {
+        "dt_myr": 0.78125,
+        "n_steps": 320,
+        "mass_rel_drift": 3.308464613382966e-14,
+        "energy_start": -20.47460338888986,
+        "energy_end": -15.733500401651828,
+        "work_ext": 4.741161123332473,
+        "energy_balance_rel_drift": 2.8394246929040714e-06,
+        "nyquist_ratio": 3.0137003943995218e-18,
+        "boundary_density_ratio": 8.632384006747908e-15
+      },
+      "observables": {
+        "dr_peak_parab_kpc": 3.0634727659026355,
+        "x_peak_parab_kpc": 3.0634727659026355,
+        "sigma_peak_parab": 0.0040034536106906965,
+        "dr_peak_exact_kpc": 1.0322227659026346,
+        "x_peak_exact_kpc": 1.0322227659026346,
+        "sigma_peak_exact": 0.004001922103163885,
+        "rel_peak_amp": 0.7802544467054401,
+        "core_retention": 0.7906521704691437
+      }
+    },
+    {
+      "N": 512,
+      "L_kpc": 4000.0,
+      "dx_kpc": 7.8125,
+      "xi_kpc": 80.0,
+      "stability": {
+        "nu_kin": 81.81697319999999,
+        "dx_nyq_limit_kpc": 17.9519580205131,
+        "max_abs_phi": 32.6141405875,
+        "dt_kin_limit_myr": 0.2374579855411638,
+        "dt_pot_limit_myr": 0.2508634957910187,
+        "dt_max_myr": 0.2374579855411638
+      },
+      "diagnostics": {
+        "dt_myr": 0.1953125,
+        "n_steps": 1280,
+        "mass_rel_drift": 2.2426505097428157e-13,
+        "energy_start": -20.47460338888986,
+        "energy_end": -15.733415194033585,
+        "work_ext": 4.741191829243042,
+        "energy_balance_rel_drift": 1.7750706554505445e-07,
+        "nyquist_ratio": 1.2445145290488707e-20,
+        "boundary_density_ratio": 4.997481288515292e-15
+      },
+      "observables": {
+        "dr_peak_parab_kpc": 1.5404961202333407,
+        "x_peak_parab_kpc": 1.5404961202333407,
+        "sigma_peak_parab": 0.004002009735404694,
+        "dr_peak_exact_kpc": 0.9936211202333407,
+        "x_peak_exact_kpc": 0.9936211202333407,
+        "sigma_peak_exact": 0.004001760346535631,
+        "rel_peak_amp": 0.7802229090279876,
+        "core_retention": 0.7931578111196353
+      }
+    },
+    {
+      "N": 1024,
+      "L_kpc": 4000.0,
+      "dx_kpc": 3.90625,
+      "xi_kpc": 80.0,
+      "stability": {
+        "nu_kin": 81.81697319999999,
+        "dx_nyq_limit_kpc": 17.9519580205131,
+        "max_abs_phi": 32.6141405875,
+        "dt_kin_limit_myr": 0.05936449638529095,
+        "dt_pot_limit_myr": 0.2508634957910187,
+        "dt_max_myr": 0.05936449638529095
+      },
+      "diagnostics": {
+        "dt_myr": 0.048828125,
+        "n_steps": 5120,
+        "mass_rel_drift": 8.839595722065492e-13,
+        "energy_start": -20.47460338888986,
+        "energy_end": -15.733409868070957,
+        "work_ext": 4.741193747993126,
+        "energy_balance_rel_drift": 1.1095415048081573e-08,
+        "nyquist_ratio": 1.6721173726329875e-22,
+        "boundary_density_ratio": 4.545431716810917e-15
+      },
+      "observables": {
+        "dr_peak_parab_kpc": 1.1096791452857593,
+        "x_peak_parab_kpc": 1.1096791452857593,
+        "sigma_peak_parab": 0.004001800168795981,
+        "dr_peak_exact_kpc": 0.9924916452857593,
+        "x_peak_exact_kpc": 0.9924916452857593,
+        "sigma_peak_exact": 0.004001750225713942,
+        "rel_peak_amp": 0.7802209357721562,
+        "core_retention": 0.7920057111445187
+      }
+    }
+  ],
+  "stage1_richardson": {
+    "dr_parab_256_512_1024": {
+      "observed_order_p": 1.8217468179151155,
+      "q_richardson": 0.9397376331803582,
+      "gci_fine_pct": 19.14309113892992,
+      "monotone": true
+    },
+    "dr_exact_256_512_1024": {
+      "observed_order_p": 5.094938177552452,
+      "q_richardson": 0.9924576009901489,
+      "gci_fine_pct": 0.004287730754727987,
+      "monotone": true
+    },
+    "sigma_exact_256_512_1024": {
+      "observed_order_p": 3.9984265010039457,
+      "q_richardson": 0.004001749550207055,
+      "gci_fine_pct": 2.1100357621656234e-05,
+      "monotone": true
+    }
+  },
+  "stage2_temporal_splitting": [
+    {
+      "n_steps": 1280,
+      "dt_myr": 0.1953125,
+      "static_energy_rel_drift": 2.2794381904181246e-08,
+      "td_work_energy_rel_drift": 1.7750706554505445e-07,
+      "mass_rel_drift": 2.2426505097428157e-13,
+      "psi_l2_err_vs_ref": 4.403335432804921e-06
+    },
+    {
+      "n_steps": 2560,
+      "dt_myr": 0.09765625,
+      "static_energy_rel_drift": 5.699220560874894e-09,
+      "td_work_energy_rel_drift": 4.43776618588022e-08,
+      "mass_rel_drift": 3.5282887722587465e-13,
+      "psi_l2_err_vs_ref": 1.0484155487671754e-06
+    },
+    {
+      "n_steps": 5120,
+      "dt_myr": 0.048828125,
+      "static_energy_rel_drift": 1.425460250198534e-09,
+      "td_work_energy_rel_drift": 1.1095362255208556e-08,
+      "mass_rel_drift": 8.45101766344669e-13,
+      "psi_l2_err_vs_ref": 2.096832031646723e-07
+    },
+    {
+      "n_steps": 10240,
+      "dt_myr": 0.0244140625,
+      "static_energy_rel_drift": 3.5808880150207953e-10,
+      "td_work_energy_rel_drift": 2.775683119660478e-09,
+      "mass_rel_drift": 1.7283952047364433e-12,
+      "psi_l2_err_vs_ref": 0.0
+    }
+  ],
+  "stage3_box_independence": {
+    "L4_Mpc": {
+      "N": 512,
+      "L_kpc": 4000.0,
+      "dx_kpc": 7.8125,
+      "xi_kpc": 80.0,
+      "stability": {
+        "nu_kin": 81.81697319999999,
+        "dx_nyq_limit_kpc": 17.9519580205131,
+        "max_abs_phi": 32.6141405875,
+        "dt_kin_limit_myr": 0.2374579855411638,
+        "dt_pot_limit_myr": 0.2508634957910187,
+        "dt_max_myr": 0.2374579855411638
+      },
+      "diagnostics": {
+        "dt_myr": 0.1953125,
+        "n_steps": 1280,
+        "mass_rel_drift": 2.2426505097428157e-13,
+        "energy_start": -20.47460338888986,
+        "energy_end": -15.733415194033585,
+        "work_ext": 4.741191829243042,
+        "energy_balance_rel_drift": 1.7750706554505445e-07,
+        "nyquist_ratio": 1.2445145290488707e-20,
+        "boundary_density_ratio": 4.997481288515292e-15
+      },
+      "observables": {
+        "dr_peak_parab_kpc": 1.5404961202333407,
+        "x_peak_parab_kpc": 1.5404961202333407,
+        "sigma_peak_parab": 0.004002009735404694,
+        "dr_peak_exact_kpc": 0.9936211202333407,
+        "x_peak_exact_kpc": 0.9936211202333407,
+        "sigma_peak_exact": 0.004001760346535631,
+        "rel_peak_amp": 0.7802229090279876,
+        "core_retention": 0.7931578111196353
+      }
+    },
+    "L8_Mpc": {
+      "N": 1024,
+      "L_kpc": 8000.0,
+      "dx_kpc": 7.8125,
+      "xi_kpc": 80.0,
+      "stability": {
+        "nu_kin": 81.81697319999999,
+        "dx_nyq_limit_kpc": 17.9519580205131,
+        "max_abs_phi": 32.6141405875,
+        "dt_kin_limit_myr": 0.2374579855411638,
+        "dt_pot_limit_myr": 0.2508634957910187,
+        "dt_max_myr": 0.2374579855411638
+      },
+      "diagnostics": {
+        "dt_myr": 0.1953125,
+        "n_steps": 1280,
+        "mass_rel_drift": 2.238209617644315e-13,
+        "energy_start": -20.47460338888986,
+        "energy_end": -15.733415194033618,
+        "work_ext": 0.0,
+        "energy_balance_rel_drift": 0.2315643485152418,
+        "nyquist_ratio": 3.2376140994234343e-29,
+        "boundary_density_ratio": 7.475562099951705e-25
+      },
+      "observables": {
+        "dr_peak_parab_kpc": 1.5404964816197397,
+        "x_peak_parab_kpc": 1.5404964816197397,
+        "sigma_peak_parab": 0.004002009733782846,
+        "dr_peak_exact_kpc": 0.9936214816197406,
+        "x_peak_exact_kpc": 0.9936214816197406,
+        "sigma_peak_exact": 0.004001760344875254,
+        "rel_peak_amp": 0.7802229087042641,
+        "core_retention": 0.7931578111272652
+      }
+    },
+    "dr_shift_exact_kpc": 3.6138639991634136e-07,
+    "dr_shift_parab_kpc": 3.6138639902816294e-07,
+    "sigma_rel_shift": 4.1491157727143755e-10
+  },
+  "stage4_xi_bound_sweep": {
+    "xi_grid_kpc": [
+      40.0,
+      60.0,
+      80.0,
+      90.0,
+      100.0,
+      105.0,
+      110.0,
+      115.0,
+      120.0,
+      130.0,
+      140.0,
+      150.0
+    ],
+    "dx_7p81_kpc": [
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 40.0,
+        "stability": {
+          "nu_kin": 40.908486599999996,
+          "dx_nyq_limit_kpc": 8.97597901025655,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.4749159710823276,
+          "dt_pot_limit_myr": 0.12543174789550934,
+          "dt_max_myr": 0.12543174789550934
+        },
+        "diagnostics": {
+          "dt_myr": 0.10032102728731943,
+          "n_steps": 2492,
+          "mass_rel_drift": 3.6504133049675137e-13,
+          "energy_start": -20.578332992768107,
+          "energy_end": -15.970104606283538,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2239359421438097,
+          "nyquist_ratio": 4.675188994963858e-30,
+          "boundary_density_ratio": 8.92199328350497e-27
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 0.29581184232784496,
+          "x_peak_parab_kpc": -0.29581184232784496,
+          "sigma_peak_parab": 0.00674490162381354,
+          "dr_peak_exact_kpc": 0.5301868423278453,
+          "x_peak_exact_kpc": -0.5301868423278453,
+          "sigma_peak_exact": 0.006745390829188697,
+          "rel_peak_amp": 1.3151483346164081,
+          "core_retention": 0.8440737253152716
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 60.0,
+        "stability": {
+          "nu_kin": 61.3627299,
+          "dx_nyq_limit_kpc": 13.463968515384824,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.3166106473882183,
+          "dt_pot_limit_myr": 0.18814762184326403,
+          "dt_max_myr": 0.18814762184326403
+        },
+        "diagnostics": {
+          "dt_myr": 0.15051173991571343,
+          "n_steps": 1661,
+          "mass_rel_drift": 2.8155255904493965e-13,
+          "energy_start": -20.535112324485507,
+          "energy_end": -15.870008260973616,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.227176944045704,
+          "nyquist_ratio": 6.456839848704108e-24,
+          "boundary_density_ratio": 4.249608706498386e-19
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 8.354992145450126,
+          "x_peak_parab_kpc": 8.354992145450126,
+          "sigma_peak_parab": 0.0051891375214678,
+          "dr_peak_exact_kpc": 8.589367145450126,
+          "x_peak_exact_kpc": 8.589367145450126,
+          "sigma_peak_exact": 0.005189515214745861,
+          "rel_peak_amp": 1.0117993849379971,
+          "core_retention": 0.830925030204665
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 80.0,
+        "stability": {
+          "nu_kin": 81.81697319999999,
+          "dx_nyq_limit_kpc": 17.9519580205131,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.2374579855411638,
+          "dt_pot_limit_myr": 0.2508634957910187,
+          "dt_max_myr": 0.2374579855411638
+        },
+        "diagnostics": {
+          "dt_myr": 0.18982536066818528,
+          "n_steps": 1317,
+          "mass_rel_drift": 1.9451107391432738e-13,
+          "energy_start": -20.47460338888986,
+          "energy_end": -15.733414879310777,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2315643638866185,
+          "nyquist_ratio": 1.2639577194452175e-20,
+          "boundary_density_ratio": 4.996603632846789e-15
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 1.5404753660574522,
+          "x_peak_parab_kpc": 1.5404753660574522,
+          "sigma_peak_parab": 0.004002009133654382,
+          "dr_peak_exact_kpc": 0.9936003660574517,
+          "x_peak_exact_kpc": 0.9936003660574517,
+          "sigma_peak_exact": 0.004001759748421409,
+          "rel_peak_amp": 0.7802227924137034,
+          "core_retention": 0.7931577222967354
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 90.0,
+        "stability": {
+          "nu_kin": 92.04409485,
+          "dx_nyq_limit_kpc": 20.195952773077238,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.21107376492547889,
+          "dt_pot_limit_myr": 0.28222143276489603,
+          "dt_max_myr": 0.21107376492547889
+        },
+        "diagnostics": {
+          "dt_myr": 0.1688048615800135,
+          "n_steps": 1481,
+          "mass_rel_drift": 2.5401902803423577e-13,
+          "energy_start": -20.437865820849648,
+          "energy_end": -15.65443580412734,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23404743228338945,
+          "nyquist_ratio": 9.476998695893736e-20,
+          "boundary_density_ratio": 7.19928430389053e-14
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 21.38977701752363,
+          "x_peak_parab_kpc": 21.38977701752363,
+          "sigma_peak_parab": 0.004028337729581409,
+          "dr_peak_exact_kpc": 21.546027017523627,
+          "x_peak_exact_kpc": 21.546027017523627,
+          "sigma_peak_exact": 0.004027975214547546,
+          "rel_peak_amp": 0.7853340198414445,
+          "core_retention": 0.7748123762234597
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 100.0,
+        "stability": {
+          "nu_kin": 102.2712165,
+          "dx_nyq_limit_kpc": 22.439947525641376,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.189966388432931,
+          "dt_pot_limit_myr": 0.3135793697387734,
+          "dt_max_myr": 0.189966388432931
+        },
+        "diagnostics": {
+          "dt_myr": 0.15188335358444716,
+          "n_steps": 1646,
+          "mass_rel_drift": 2.691180611691379e-13,
+          "energy_start": -20.396806185981177,
+          "energy_end": -15.570137060635792,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2366384757169864,
+          "nyquist_ratio": 1.2238039685707419e-18,
+          "boundary_density_ratio": 1.2601539592454047e-12
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 13.08085432770265,
+          "x_peak_parab_kpc": 13.08085432770265,
+          "sigma_peak_parab": 0.0039554956043112485,
+          "dr_peak_exact_kpc": 13.08085432770265,
+          "x_peak_exact_kpc": 13.08085432770265,
+          "sigma_peak_exact": 0.003955404849999972,
+          "rel_peak_amp": 0.7711849814100085,
+          "core_retention": 0.7573116400169906
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 105.0,
+        "stability": {
+          "nu_kin": 107.384777325,
+          "dx_nyq_limit_kpc": 23.561944901923443,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.18092036993612476,
+          "dt_pot_limit_myr": 0.3292583382257121,
+          "dt_max_myr": 0.18092036993612476
+        },
+        "diagnostics": {
+          "dt_myr": 0.14467592592592593,
+          "n_steps": 1728,
+          "mass_rel_drift": 2.7444713168733865e-13,
+          "energy_start": -20.37465559348634,
+          "energy_end": -15.526415276234577,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23795446725498118,
+          "nyquist_ratio": 3.617303497055974e-18,
+          "boundary_density_ratio": 4.1600517158520505e-12
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 8.211460044056185,
+          "x_peak_parab_kpc": 8.211460044056185,
+          "sigma_peak_parab": 0.003846456802119946,
+          "dr_peak_exact_kpc": 8.211460044056185,
+          "x_peak_exact_kpc": 8.211460044056185,
+          "sigma_peak_exact": 0.003846471762185601,
+          "rel_peak_amp": 0.7499463056013711,
+          "core_retention": 0.7476093029553019
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 110.0,
+        "stability": {
+          "nu_kin": 112.49833815,
+          "dx_nyq_limit_kpc": 24.683942278205514,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.17269671675721,
+          "dt_pot_limit_myr": 0.3449373067126507,
+          "dt_max_myr": 0.17269671675721
+        },
+        "diagnostics": {
+          "dt_myr": 0.13812154696132597,
+          "n_steps": 1810,
+          "mass_rel_drift": 2.6600943670018746e-13,
+          "energy_start": -20.351424484284443,
+          "energy_end": -15.481866641357868,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23927356272711486,
+          "nyquist_ratio": 3.296474358842319e-18,
+          "boundary_density_ratio": 5.93003289806966e-12
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 3.2665937908472458,
+          "x_peak_parab_kpc": 3.2665937908472458,
+          "sigma_peak_parab": 0.003702049643509005,
+          "dr_peak_exact_kpc": 3.2665937908472458,
+          "x_peak_exact_kpc": 3.2665937908472458,
+          "sigma_peak_exact": 0.0037021525644921195,
+          "rel_peak_amp": 0.7218084026531165,
+          "core_retention": 0.738082813125841
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 115.0,
+        "stability": {
+          "nu_kin": 117.61189897499999,
+          "dx_nyq_limit_kpc": 25.80593965448758,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.16518816385472262,
+          "dt_pot_limit_myr": 0.3606162751995894,
+          "dt_max_myr": 0.16518816385472262
+        },
+        "diagnostics": {
+          "dt_myr": 0.1321353065539112,
+          "n_steps": 1892,
+          "mass_rel_drift": 3.4106051316484804e-13,
+          "energy_start": -20.32711285837548,
+          "energy_end": -15.436653342912823,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2405880042845148,
+          "nyquist_ratio": 9.908858875951494e-18,
+          "boundary_density_ratio": 2.2641096312805578e-11
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 1.6814511027482768,
+          "x_peak_parab_kpc": -1.6814511027482768,
+          "sigma_peak_parab": 0.0035334273271485704,
+          "dr_peak_exact_kpc": 1.6814511027482766,
+          "x_peak_exact_kpc": -1.6814511027482766,
+          "sigma_peak_exact": 0.0035334868861117267,
+          "rel_peak_amp": 0.6889236682254155,
+          "core_retention": 0.7295861301291179
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 120.0,
+        "stability": {
+          "nu_kin": 122.7254598,
+          "dx_nyq_limit_kpc": 26.927937030769648,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.15830532369410916,
+          "dt_pot_limit_myr": 0.37629524368652806,
+          "dt_max_myr": 0.15830532369410916
+        },
+        "diagnostics": {
+          "dt_myr": 0.12658227848101267,
+          "n_steps": 1975,
+          "mass_rel_drift": 2.8999025403209084e-13,
+          "energy_start": -20.30172071575945,
+          "energy_end": -15.390933594217993,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.24189019198404213,
+          "nyquist_ratio": 2.547065565795532e-17,
+          "boundary_density_ratio": 6.938205103904294e-11
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 6.629900363944099,
+          "x_peak_parab_kpc": -6.629900363944099,
+          "sigma_peak_parab": 0.0033507227496425494,
+          "dr_peak_exact_kpc": 6.629900363944099,
+          "x_peak_exact_kpc": -6.629900363944099,
+          "sigma_peak_exact": 0.003350692796477477,
+          "rel_peak_amp": 0.6532843185349663,
+          "core_retention": 0.722626731032447
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 130.0,
+        "stability": {
+          "nu_kin": 132.95258145,
+          "dx_nyq_limit_kpc": 29.171931783333786,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.1461279911022546,
+          "dt_pot_limit_myr": 0.4076531806604054,
+          "dt_max_myr": 0.1461279911022546
+        },
+        "diagnostics": {
+          "dt_myr": 0.1168770453482936,
+          "n_steps": 2139,
+          "mass_rel_drift": 2.8443913890896506e-13,
+          "energy_start": -20.247694880406197,
+          "energy_end": -15.298583891261046,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.24442836670432208,
+          "nyquist_ratio": 8.197095607831036e-17,
+          "boundary_density_ratio": 3.5234656377729954e-10
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 16.178747176968,
+          "x_peak_parab_kpc": -16.178747176968,
+          "sigma_peak_parab": 0.002975554953677637,
+          "dr_peak_exact_kpc": 16.256872176968,
+          "x_peak_exact_kpc": -16.256872176968,
+          "sigma_peak_exact": 0.002975586833913284,
+          "rel_peak_amp": 0.5801499376720686,
+          "core_retention": 0.7132042880561462
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 140.0,
+        "stability": {
+          "nu_kin": 143.17970309999998,
+          "dx_nyq_limit_kpc": 31.415926535897924,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.13569027745209358,
+          "dt_pot_limit_myr": 0.43901111763428274,
+          "dt_max_myr": 0.13569027745209358
+        },
+        "diagnostics": {
+          "dt_myr": 0.10850694444444445,
+          "n_steps": 2304,
+          "mass_rel_drift": 3.6770586575585175e-13,
+          "energy_start": -20.189346978224684,
+          "energy_end": -15.205979825900425,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2468315175175846,
+          "nyquist_ratio": 1.2986082044620978e-16,
+          "boundary_density_ratio": 9.764306670113338e-10
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 24.457672929670444,
+          "x_peak_parab_kpc": -24.457672929670444,
+          "sigma_peak_parab": 0.00262431694966217,
+          "dr_peak_exact_kpc": 24.692047929670444,
+          "x_peak_exact_kpc": -24.692047929670444,
+          "sigma_peak_exact": 0.002624381959768866,
+          "rel_peak_amp": 0.5116755501923219,
+          "core_retention": 0.7072492773644871
+        }
+      },
+      {
+        "N": 512,
+        "L_kpc": 4000.0,
+        "dx_kpc": 7.8125,
+        "xi_kpc": 150.0,
+        "stability": {
+          "nu_kin": 153.40682475,
+          "dx_nyq_limit_kpc": 33.65992128846206,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.12664425895528733,
+          "dt_pot_limit_myr": 0.4703690546081601,
+          "dt_max_myr": 0.12664425895528733
+        },
+        "diagnostics": {
+          "dt_myr": 0.1012965964343598,
+          "n_steps": 2468,
+          "mass_rel_drift": 3.530509218307997e-13,
+          "energy_start": -20.12667700921491,
+          "energy_end": -15.114180248083237,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2490474090102764,
+          "nyquist_ratio": 7.798602824223765e-17,
+          "boundary_density_ratio": 1.0144266510785432e-09
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 85.27773899026205,
+          "x_peak_parab_kpc": 85.27773899026205,
+          "sigma_peak_parab": 0.0025182780133633587,
+          "dr_peak_exact_kpc": 85.43398899026205,
+          "x_peak_exact_kpc": 85.43398899026205,
+          "sigma_peak_exact": 0.0025182586778328448,
+          "rel_peak_amp": 0.4909847020211163,
+          "core_retention": 0.7017864155462645
+        }
+      }
+    ],
+    "dx_3p91_kpc": [
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 40.0,
+        "stability": {
+          "nu_kin": 40.908486599999996,
+          "dx_nyq_limit_kpc": 8.97597901025655,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.1187289927705819,
+          "dt_pot_limit_myr": 0.12543174789550934,
+          "dt_max_myr": 0.1187289927705819
+        },
+        "diagnostics": {
+          "dt_myr": 0.048828125,
+          "n_steps": 5120,
+          "mass_rel_drift": 8.639755577632964e-13,
+          "energy_start": -20.578332992768107,
+          "energy_end": -15.970103585075247,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.22393599176922355,
+          "nyquist_ratio": 2.0328860849052362e-29,
+          "boundary_density_ratio": 4.9410048390478814e-27
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 0.47931657096368396,
+          "x_peak_parab_kpc": -0.47931657096368396,
+          "sigma_peak_parab": 0.006745234852725448,
+          "dr_peak_exact_kpc": 0.5574415709636842,
+          "x_peak_exact_kpc": -0.5574415709636842,
+          "sigma_peak_exact": 0.0067453855205639145,
+          "rel_peak_amp": 1.3151472995942397,
+          "core_retention": 0.8441314969571079
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 60.0,
+        "stability": {
+          "nu_kin": 61.3627299,
+          "dx_nyq_limit_kpc": 13.463968515384824,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.07915266184705458,
+          "dt_pot_limit_myr": 0.18814762184326403,
+          "dt_max_myr": 0.07915266184705458
+        },
+        "diagnostics": {
+          "dt_myr": 0.048828125,
+          "n_steps": 5120,
+          "mass_rel_drift": 7.334133300673781e-13,
+          "energy_start": -20.535112324485507,
+          "energy_end": -15.870005397294847,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.22717708349849705,
+          "nyquist_ratio": 5.930760403349247e-26,
+          "boundary_density_ratio": 3.210051784550915e-19
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 8.562332819379554,
+          "x_peak_parab_kpc": 8.562332819379554,
+          "sigma_peak_parab": 0.005189400035487071,
+          "dr_peak_exact_kpc": 8.640457819379556,
+          "x_peak_exact_kpc": 8.640457819379556,
+          "sigma_peak_exact": 0.005189507213228204,
+          "rel_peak_amp": 1.0117978248827109,
+          "core_retention": 0.8309317675610406
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 80.0,
+        "stability": {
+          "nu_kin": 81.81697319999999,
+          "dx_nyq_limit_kpc": 17.9519580205131,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.05936449638529095,
+          "dt_pot_limit_myr": 0.2508634957910187,
+          "dt_max_myr": 0.05936449638529095
+        },
+        "diagnostics": {
+          "dt_myr": 0.04748338081671415,
+          "n_steps": 5265,
+          "mass_rel_drift": 1.0502709812953977e-12,
+          "energy_start": -20.47460338888986,
+          "energy_end": -15.733409848785588,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23156460958247368,
+          "nyquist_ratio": 1.702696499189105e-22,
+          "boundary_density_ratio": 4.545120079806991e-15
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 1.1096778114184043,
+          "x_peak_parab_kpc": 1.1096778114184043,
+          "sigma_peak_parab": 0.004001800132091902,
+          "dr_peak_exact_kpc": 0.992490311418404,
+          "x_peak_exact_kpc": 0.992490311418404,
+          "sigma_peak_exact": 0.004001750189059589,
+          "rel_peak_amp": 0.7802209286256598,
+          "core_retention": 0.7920057056822855
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 90.0,
+        "stability": {
+          "nu_kin": 92.04409485,
+          "dx_nyq_limit_kpc": 20.195952773077238,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.05276844123136972,
+          "dt_pot_limit_myr": 0.28222143276489603,
+          "dt_max_myr": 0.05276844123136972
+        },
+        "diagnostics": {
+          "dt_myr": 0.04220834036805673,
+          "n_steps": 5923,
+          "mass_rel_drift": 9.288125824014056e-13,
+          "energy_start": -20.437865820849648,
+          "energy_end": -15.65443170192016,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23404763299941414,
+          "nyquist_ratio": 1.3255167962859602e-21,
+          "boundary_density_ratio": 6.335986215860536e-14
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 21.52426755262043,
+          "x_peak_parab_kpc": 21.52426755262043,
+          "sigma_peak_parab": 0.004028039899614199,
+          "dr_peak_exact_kpc": 21.52426755262043,
+          "x_peak_exact_kpc": 21.52426755262043,
+          "sigma_peak_exact": 0.004027968030153543,
+          "rel_peak_amp": 0.7853326191006945,
+          "core_retention": 0.773037992227889
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 100.0,
+        "stability": {
+          "nu_kin": 102.2712165,
+          "dx_nyq_limit_kpc": 22.439947525641376,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.04749159710823275,
+          "dt_pot_limit_myr": 0.3135793697387734,
+          "dt_max_myr": 0.04749159710823275
+        },
+        "diagnostics": {
+          "dt_myr": 0.03798814769791825,
+          "n_steps": 6581,
+          "mass_rel_drift": 1.0751399770470012e-12,
+          "energy_start": -20.396806185981177,
+          "energy_end": -15.57013362110615,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2366386443477814,
+          "nyquist_ratio": 1.8191132936400674e-20,
+          "boundary_density_ratio": 1.2189786960967437e-12
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 13.100765852506253,
+          "x_peak_parab_kpc": 13.100765852506253,
+          "sigma_peak_parab": 0.003955371696495276,
+          "dr_peak_exact_kpc": 13.100765852506253,
+          "x_peak_exact_kpc": 13.100765852506253,
+          "sigma_peak_exact": 0.003955401232966778,
+          "rel_peak_amp": 0.7711842761973228,
+          "core_retention": 0.7545936318788502
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 105.0,
+        "stability": {
+          "nu_kin": 107.384777325,
+          "dx_nyq_limit_kpc": 23.561944901923443,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.04523009248403119,
+          "dt_pot_limit_myr": 0.3292583382257121,
+          "dt_max_myr": 0.04523009248403119
+        },
+        "diagnostics": {
+          "dt_myr": 0.0361794500723589,
+          "n_steps": 6910,
+          "mass_rel_drift": 9.781064846947625e-13,
+          "energy_start": -20.37465559348634,
+          "energy_end": -15.526412109334945,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23795462268826528,
+          "nyquist_ratio": 4.8162563992930756e-20,
+          "boundary_density_ratio": 4.127307177285876e-12
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 8.234334841981363,
+          "x_peak_parab_kpc": 8.234334841981363,
+          "sigma_peak_parab": 0.003846465170339064,
+          "dr_peak_exact_kpc": 8.234334841981365,
+          "x_peak_exact_kpc": 8.234334841981365,
+          "sigma_peak_exact": 0.0038464691138674102,
+          "rel_peak_amp": 0.7499457892589758,
+          "core_retention": 0.7444730536229269
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 110.0,
+        "stability": {
+          "nu_kin": 112.49833815,
+          "dx_nyq_limit_kpc": 24.683942278205514,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.0431741791893025,
+          "dt_pot_limit_myr": 0.3449373067126507,
+          "dt_max_myr": 0.0431741791893025
+        },
+        "diagnostics": {
+          "dt_myr": 0.034535156789611825,
+          "n_steps": 7239,
+          "mass_rel_drift": 1.2438938767900248e-12,
+          "energy_start": -20.351424484284443,
+          "energy_end": -15.481863722186654,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.23927370616529123,
+          "nyquist_ratio": 3.896020821934033e-20,
+          "boundary_density_ratio": 4.296788399445262e-12
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 3.274897585939665,
+          "x_peak_parab_kpc": 3.274897585939665,
+          "sigma_peak_parab": 0.003702149107522934,
+          "dr_peak_exact_kpc": 3.274897585939665,
+          "x_peak_exact_kpc": 3.274897585939665,
+          "sigma_peak_exact": 0.003702150139254933,
+          "rel_peak_amp": 0.7218079298048076,
+          "core_retention": 0.7346561150922603
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 115.0,
+        "stability": {
+          "nu_kin": 117.61189897499999,
+          "dx_nyq_limit_kpc": 25.80593965448758,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.041297040963680656,
+          "dt_pot_limit_myr": 0.3606162751995894,
+          "dt_max_myr": 0.041297040963680656
+        },
+        "diagnostics": {
+          "dt_myr": 0.0330338266384778,
+          "n_steps": 7568,
+          "mass_rel_drift": 1.4923617897011348e-12,
+          "energy_start": -20.32711285837548,
+          "energy_end": -15.436650650238537,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.24058813675164403,
+          "nyquist_ratio": 1.5884343176125327e-19,
+          "boundary_density_ratio": 2.2187816729202916e-11
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 1.7070853922378482,
+          "x_peak_parab_kpc": -1.7070853922378482,
+          "sigma_peak_parab": 0.003533472457795496,
+          "dr_peak_exact_kpc": 1.7070853922378486,
+          "x_peak_exact_kpc": -1.7070853922378486,
+          "sigma_peak_exact": 0.0035334852884257605,
+          "rel_peak_amp": 0.6889233567247048,
+          "core_retention": 0.7259899556246402
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 120.0,
+        "stability": {
+          "nu_kin": 122.7254598,
+          "dx_nyq_limit_kpc": 26.927937030769648,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.03957633092352729,
+          "dt_pot_limit_myr": 0.37629524368652806,
+          "dt_max_myr": 0.03957633092352729
+        },
+        "diagnostics": {
+          "dt_myr": 0.03165759149043941,
+          "n_steps": 7897,
+          "mass_rel_drift": 1.3051781877493334e-12,
+          "energy_start": -20.30172071575945,
+          "energy_end": -15.390931110948586,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2418903143022161,
+          "nyquist_ratio": 3.2863217285276954e-19,
+          "boundary_density_ratio": 5.942346351714749e-11
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 6.657261537118122,
+          "x_peak_parab_kpc": -6.657261537118122,
+          "sigma_peak_parab": 0.003350698644237661,
+          "dr_peak_exact_kpc": 6.657261537118121,
+          "x_peak_exact_kpc": -6.657261537118121,
+          "sigma_peak_exact": 0.0033506918252674935,
+          "rel_peak_amp": 0.65328412917823,
+          "core_retention": 0.7189365273186981
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 130.0,
+        "stability": {
+          "nu_kin": 132.95258145,
+          "dx_nyq_limit_kpc": 29.171931783333786,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.03653199777556365,
+          "dt_pot_limit_myr": 0.4076531806604054,
+          "dt_max_myr": 0.03653199777556365
+        },
+        "diagnostics": {
+          "dt_myr": 0.029222676797194622,
+          "n_steps": 8555,
+          "mass_rel_drift": 1.2825296380469802e-12,
+          "energy_start": -20.247694880406197,
+          "energy_end": -15.298581763888828,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2444284717717004,
+          "nyquist_ratio": 1.0852062353427705e-18,
+          "boundary_density_ratio": 3.051928609906615e-10
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 16.255286275799637,
+          "x_peak_parab_kpc": -16.255286275799637,
+          "sigma_peak_parab": 0.0029755776658182674,
+          "dr_peak_exact_kpc": 16.294348775799637,
+          "x_peak_exact_kpc": -16.294348775799637,
+          "sigma_peak_exact": 0.00297558594175821,
+          "rel_peak_amp": 0.5801497637286619,
+          "core_retention": 0.7093547381243189
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 140.0,
+        "stability": {
+          "nu_kin": 143.17970309999998,
+          "dx_nyq_limit_kpc": 31.415926535897924,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.033922569363023396,
+          "dt_pot_limit_myr": 0.43901111763428274,
+          "dt_max_myr": 0.033922569363023396
+        },
+        "diagnostics": {
+          "dt_myr": 0.027135569304244003,
+          "n_steps": 9213,
+          "mass_rel_drift": 1.4261924974334755e-12,
+          "energy_start": -20.189346978224684,
+          "energy_end": -15.205977985260251,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.24683160868646564,
+          "nyquist_ratio": 1.6022855791273336e-18,
+          "boundary_density_ratio": 7.231079202919502e-10
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 24.61619667997332,
+          "x_peak_parab_kpc": -24.61619667997332,
+          "sigma_peak_parab": 0.0026243644355091276,
+          "dr_peak_exact_kpc": 24.65525917997332,
+          "x_peak_exact_kpc": -24.65525917997332,
+          "sigma_peak_exact": 0.002624380610263794,
+          "rel_peak_amp": 0.5116752870794211,
+          "core_retention": 0.7031182314602136
+        }
+      },
+      {
+        "N": 1024,
+        "L_kpc": 4000.0,
+        "dx_kpc": 3.90625,
+        "xi_kpc": 150.0,
+        "stability": {
+          "nu_kin": 153.40682475,
+          "dx_nyq_limit_kpc": 33.65992128846206,
+          "max_abs_phi": 32.6141405875,
+          "dt_kin_limit_myr": 0.03166106473882183,
+          "dt_pot_limit_myr": 0.4703690546081601,
+          "dt_max_myr": 0.03166106473882183
+        },
+        "diagnostics": {
+          "dt_myr": 0.025326714618579677,
+          "n_steps": 9871,
+          "mass_rel_drift": 1.465716437110131e-12,
+          "energy_start": -20.12667700921491,
+          "energy_end": -15.114178631448755,
+          "work_ext": 0.0,
+          "energy_balance_rel_drift": 0.2490474893332468,
+          "nyquist_ratio": 1.303976372326458e-18,
+          "boundary_density_ratio": 9.110348202046965e-10
+        },
+        "observables": {
+          "dr_peak_parab_kpc": 85.41079080644153,
+          "x_peak_parab_kpc": 85.41079080644153,
+          "sigma_peak_parab": 0.002518262261908863,
+          "dr_peak_exact_kpc": 85.44985330644153,
+          "x_peak_exact_kpc": 85.44985330644153,
+          "sigma_peak_exact": 0.002518258045575311,
+          "rel_peak_amp": 0.4909845787499133,
+          "core_retention": 0.6972891399091873
+        }
+      }
+    ],
+    "xi_max_7p81_kpc": 86.81496149893489,
+    "xi_max_3p91_kpc": 86.8223561574943,
+    "xi_drift_kpc": 0.007394658559405798
+  },
+  "ledger": {
+    "mass_norm_conservation": {
+      "value": 8.839595722065492e-13,
+      "threshold": "< 1e-10",
+      "pass": true
+    },
+    "total_energy_drift_static": {
+      "value": 1.425460250198534e-09,
+      "halving_ratios": [
+        3.9995612839875867,
+        3.9981616885361224
+      ],
+      "threshold": "< 1e-4 and ~4x drop per dt/2",
+      "pass": true
+    },
+    "total_energy_drift_td_work": {
+      "value": 1.1095362255208556e-08,
+      "halving_ratios": [
+        3.9999192861902966,
+        3.9996586716192843
+      ],
+      "threshold": "< 1e-4 and ~4x drop per dt/2",
+      "pass": true
+    },
+    "nyquist_aliasing": {
+      "value": 1.6721173726329875e-22,
+      "threshold": "< 1e-6",
+      "pass": true
+    },
+    "observed_order_p": {
+      "p_dr_exact": 5.094938177552452,
+      "p_sigma_exact": 3.9984265010039457,
+      "threshold": ">= 1.8",
+      "pass": true
+    },
+    "fine_grid_gci_pct": {
+      "gci_dr_pct": 0.004287730754727987,
+      "gci_sigma_pct": 2.1100357621656234e-05,
+      "threshold": "< 2.0%",
+      "pass": true
+    },
+    "box_size_independence_kpc": {
+      "value": 3.6138639991634136e-07,
+      "threshold": "< 1.0 kpc",
+      "pass": true
+    },
+    "xi_bound_stability": {
+      "xi_max_7p8_kpc": 86.81496149893489,
+      "xi_max_3p9_kpc": 86.8223561574943,
+      "drift_kpc": 0.007394658559405798,
+      "threshold": "drift < 3.0 kpc",
+      "pass_drift": true,
+      "xi_max_le_80_kpc": false
+    }
+  }
+}

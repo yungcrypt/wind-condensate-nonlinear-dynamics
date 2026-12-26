@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Non-Perturbative Dynamics of a Phase-Incoherent Gravitational Condensate: Continuum Convergence, Mass-Ratio Lensing Dichotomy, and Expanding-Universe Soliton Formation",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-26",
+    "creators": [
+      {
+        "name": "Barrett, Peyton Randolph",
+        "affiliation": "Independent Theoretical Physics Research"
+      }
+    ],
+    "description": "We investigate the non-perturbative dynamics of a phase-incoherent gravitational condensate (the Wind sector) using unitary Strang-split Fourier Schrodinger-Poisson solvers across three regimes: (1) a four-stage continuum-convergence audit of the 1D Bullet Cluster merger confirming 8.84e-13 mass conservation, exact 4.000x second-order energy scaling, 1.67e-22 Nyquist aliasing, 3.61e-7 kpc box-size independence, GCI_fine = 0.0043%, and 0.0074 kpc bound drift at xi_max = 86.82 kpc (tightening to xi <= 30-40 kpc over the post-passage sloshing envelope); (2) live 2D self-gravitating mergers with 3D-projected Newtonian gravity and imaginary-time relaxed solitons across Bullet (10:1), El Gordo (1.5:1), and Baby Bullet (1:1), showing that live self-gravity halves the Bullet bound to xi <= 48-50 kpc and reveals a falsifiable Mass-Ratio Dichotomy (locked -2 kpc lag in 1:1 mergers vs. a positive leading offset +4.1 to +62.8 kpc opposite to SIDM drag, plus 2-4 tidal vortex-antivortex pairs in 10:1 high-speed bullets); and (3) comoving FLRW expanding-universe collapse (z = 50 -> 0) demonstrating that the Planck CMB-locked scale xi = 0.20 kpc widens collapsed halo cores by 2.29x (11.2 -> 25.6 kpc) and suppresses small-scale subhalo peaks by 72% (65 -> 18) without disturbing linear CMB or BAO scales.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "gravitational condensate",
+      "Schrodinger-Poisson",
+      "Bullet Cluster",
+      "El Gordo",
+      "weak gravitational lensing",
+      "fuzzy dark matter",
+      "soliton cores",
+      "cosmological structure formation",
+      "quantum vortices",
+      "continuum convergence"
+    ],
+    "language": "eng"
+  }
+}
