@@ -121,6 +121,17 @@ class TestPaper4NonlinearWind(unittest.TestCase):
         for forbidden in ("github.com", ".py", ".csv", ".json", ".md", "yungcrypt"):
             self.assertNotIn(forbidden, tex, f"Forbidden token {forbidden!r} found in paper/main.tex")
 
+    def test_11_lyman_alpha_exclusion_and_hierarchy_check(self) -> None:
+        # Rogers & Peiris (2021) m_eff > 2e-20 eV excludes xi >= 2.9e-4 kpc for f_cond = 1
+        j_20 = ws.flrw_jeans_scale_z0(0.20)
+        xi_lya_kpc = 0.20 * (j_20["m_eff_ev"] / 2.0e-20)
+        self.assertLess(xi_lya_kpc, 3.0e-4)
+        self.assertGreater(0.20 / xi_lya_kpc, 600.0)
+        tex = (PAPER / "main.tex").read_text(encoding="utf-8")
+        self.assertIn("Rogers2021", tex)
+        self.assertIn("Irsic2017", tex)
+        self.assertIn("2D planar", tex)
+
 
 if __name__ == "__main__":
     unittest.main()
